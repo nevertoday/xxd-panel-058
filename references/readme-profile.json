@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 058｜Poetic Conceptual Scene: reads what a photo suggests or symbolises and rebuilds it as a quiet conceptual landscape of a few simplified geometric forms — hills, buildings, roads, platforms, domes, arches, discs or tree-like shapes — ordered by careful proportion, axes, perspective and paths, like a dream map or allegorical diagram. Flat shapes with restrained edges and a light paper, powder or print feel, on a near-white ground with wide whitespace, in muted airy pale blues, mist blue and sky blue balanced by ivory, cream and soft grey-green with small touches of blush pink, soft peach or dusty rose. A few small poetic words along axes or paths. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-058 or asks for poetic geometric landscapes, surreal minimal concept art or allegorical illustration from a photo.",
-  "short_description": "诗意观念景：读懂照片的潜台词，用少量几何形体搭成一幅安静浪漫的观念景观",
+  "short_description": "雾蓝拱门·建筑轴线构图·梦境图纸：读懂照片的潜台词，用少量几何形体搭成一幅安静浪漫的观念景观",
   "zh-CN": {
-    "name": "诗意观念景",
+    "name": "雾蓝拱门·建筑轴线构图·梦境图纸",
+    "old_name": "诗意观念景",
+    "open": "漆黑的车后座、昏暗的酒吧，到了这里都换成亮堂的拱门或白台阶。日常角落长出了建筑图纸的规矩。",
+    "points": [
+      {
+        "title": "给瘫着的狗立起拱门",
+        "text": "小黑遥控器还捏在金毛爪子里。它身后立起拱门，左边叠着阶梯，四周拉着细轴线。制图线框住这只躺平的狗，画得越规矩，懒架势就越好笑。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "借蛋皮的黄铺出山坡",
+        "text": "油亮蛋皮换成哑光纸面，边缘收成平滑弧线。借来的暖黄铺成山坡托起米菲兔，坡后立着阶梯塔。俯拍小盘拉成平视远景，蛋包饭倒像座真山丘。",
+        "sample": "sample-01.jpg"
+      }
+    ],
+    "trick": "把背景转成拱门、阶梯和圆盘，再拉几条细轴线。建筑骨架自带层次，杂景靠它就能立住。挪到热咖啡上也管用：桌面变白台阶，杯后立起雾蓝拱门。",
+    "trick_prompt": "极简几何扁平插画，背景转为拱门、阶梯与圆盘，带细轴线与轻微纸感；浅米底配雾蓝和淡粉，留白排小字。",
+    "when": "光线暗或背景杂的日常照：夜车花束、酒吧酒杯、沙发上的宠物。",
     "tagline": "读懂照片在暗示什么，用严谨的几何把它搭成一幅诗意的观念景观。",
     "look": "画面不复刻现场，而是把照片暗示或象征的东西，转成少量清晰的几何形体：简化的山、建筑体、道路、平台、穹顶、拱门、圆盘或树状体，用严谨的比例、轴线、透视和路径组织成一个安静的“观念景观”，像一张梦境地图或寓意图解。形体是平面的，边缘克制，带一点纸感、粉感或版画感。背景是接近白色的淡色，留白很大；颜色以浅粉蓝、雾蓝、天空蓝为主，配象牙白、奶油白、柔和灰绿，点几处腮红粉、柔桃色或灰玫瑰。文字只有几个小小的诗性词句，沿轴线或路径放在留白里。",
     "traits": ["潜台词", "几何极简", "象征形体", "理性结构", "柔和手工质感", "淡色留白"],
