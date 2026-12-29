@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 058｜Poetic Conceptual Scene
+# XXD Panel 058｜Mist-Blue Arch · Architectural Axes · Dream Blueprint
 
 **Reads what your photo implies and builds it, with rigorous geometry, into a poetic conceptual landscape.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The pitch-black back seat of a car or a dim bar turns into a bright arch or white steps. Everyday corners take on the neat order of an architectural drawing.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2092176222445035612"><img src="./assets/examples/sample-02.jpg" alt="Raising an arch behind a sprawled dog"></a><br><strong>Raising an arch behind a sprawled dog</strong><br>In the first picture, the golden retriever still grips the small black remote in its paw. An arch rises behind it, steps stack up on the left, and thin axis lines run all around. Drafting lines box in this sprawled-out dog, and the tidier the drawing looks, the funnier the lazy pose feels.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2092176222445035612"><img src="./assets/examples/sample-01.jpg" alt="Borrowing the omelette&#x27;s yellow for a hill"></a><br><strong>Borrowing the omelette's yellow for a hill</strong><br>In the second picture, the glossy omelette layer becomes a matte paper surface with its edge smoothed into a clean curve. That borrowed warm yellow spreads into a hillside with a white bunny peeking over the crest, and a stepped tower stands behind the slope. A top-down shot of a small plate opens into an eye-level distant view, so the omurice reads like a real hill.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Turn the background into arches, steps, and discs, then run a few thin axis lines across the frame. That architectural skeleton brings its own depth, so even a cluttered scene holds together. It works on a hot coffee too: the tabletop becomes white steps, and a mist-blue arch rises behind the cup.
+
+Copy this line:
+
+> Minimal geometric flat illustration, background turned into arches, steps, and discs, with thin axis lines and slight paper texture; pale beige ground with mist blue and pale pink, small text set in the negative space.
+
+**When to use it:** Dark or cluttered everyday photos: a bouquet in a car at night, a glass at a bar, or a pet on a sofa.
+
+**Formerly:** Poetic Conceptual Scene<br>**Keywords:** Subtext · Geometric minimalism · Symbolic forms · Rational structure · Soft handmade feel · Pale whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 058 prompt.
 
-- **What it looks like:** Instead of copying the scene, it turns what the photo hints at or stands for into a few clear geometric forms: simplified hills, buildings, roads, platforms, domes, arches, discs or tree-like shapes, arranged by careful proportion, axes, perspective and paths into a quiet conceptual landscape, like a dream map or an allegorical diagram. The forms are flat with restrained edges and a slight paper, powder or print feel. The ground is a near-white tint with a great deal of space; colours are mainly pale blue, mist blue and sky blue with ivory, cream and soft grey-green, plus a few touches of blush pink, soft peach or dusty rose. Text is just a few small poetic words placed along an axis or path in the open space.
-- **Keywords:** Subtext · Geometric minimalism · Symbolic forms · Rational structure · Soft handmade feel · Pale whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

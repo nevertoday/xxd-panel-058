@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-058"
   short_description: "雾蓝拱门·建筑轴线构图·梦境图纸：读懂照片的潜台词，用少量几何形体搭成一幅安静浪漫的观念景观"
-  default_prompt: "Use $xxd-panel-058 to turn my photo into Poetic Conceptual Scene artwork."
+  default_prompt: "Use $xxd-panel-058 to turn my photo into Mist-Blue Arch artwork."
 
 policy:
   allow_implicit_invocation: true
